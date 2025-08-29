@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+GraphQL Overview
+What is GraphQL?
 
-## Getting Started
+GraphQL is a query language for APIs.
 
-First, run the development server:
+It allows you to request exactly the data you need from a server.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Unlike REST, which has multiple endpoints, GraphQL uses a single endpoint for all operations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Key Concepts
+1. Query
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+A query is used to fetch data from the server.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+You can specify exactly which fields you need in your query.
 
-## Learn More
+2. Mutation
 
-To learn more about Next.js, take a look at the following resources:
+A mutation is used to modify data on the server.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+It allows you to create, update, or delete data.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Subscription
 
-## Deploy on Vercel
+A subscription allows the server to send real-time updates to the client when data changes.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+How It Works
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Schema: Defines the types of data available and what operations can be performed on them (e.g., queries, mutations).
+
+Query Type: Handles fetching data.
+
+Mutation Type: Handles modifying data.
+
+GraphQL vs REST
+
+GraphQL uses one endpoint for all operations and lets the client request only the data it needs.
+
+REST has multiple endpoints, and the server decides what data to return, which may lead to over-fetching or under-fetching.
+
+Best Practices
+
+Request only the data you need to avoid over-fetching.
+
+Use pagination for large data sets.
+
+Always handle errors properly and provide useful error messages.
